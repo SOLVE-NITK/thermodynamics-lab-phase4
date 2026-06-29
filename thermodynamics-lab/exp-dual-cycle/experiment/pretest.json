@@ -1,0 +1,73 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "The Dual cycle is also known by what other name?",
+      "answers": {
+        "a": "Mixed cycle",
+        "b": "Trinkler cycle",
+        "c": "Sabathe cycle",
+        "d": "All of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In dual cycle, the heat addition takes place at:",
+      "answers": {
+        "a": "Constant pressure, then constant volume",
+        "b": "Constant pressure",
+        "c": "Constant volume, then constant pressure",
+        "d": "Constant volume"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The Dual cycle consists of:",
+      "answers": {
+        "a": "Two isochores and two isothermal curves",
+        "b": "Two isobars and two reversible adiabatic curves curves",
+        "c": "Two isochores, one isobar and two reversible adiabatic curves",
+        "d": "Two isobars, one isochore and two reversible adiabatic curves"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "The Dual cycle has heat addition over two processes because:",
+      "answers": {
+        "a": "This allows fuel more time to combust",
+        "b": "This decreases the load on the engine",
+        "c": "Both a and b",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "advanced"
+    }
+  ]
+}

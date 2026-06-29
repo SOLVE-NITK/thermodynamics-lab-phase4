@@ -1,0 +1,73 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "At a relative humidity of 70% which of the following is true?",
+      "answers": {
+        "a": "Dew point temperature is less than the wet bulb temperature.",
+        "b": "Dry bulb temperature is less than the dew point temperature.",
+        "c": "Wet bulb temperature is more than dry bulb temperature.",
+        "d": "The dew point temperature and the wet bulb temperature are equal."
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "If the wet bulb temperature is 15℃ and the relative humidity is 50%, find the humidity ratio of the air.",
+      "answers": {
+        "a": "0.010",
+        "b": "0.008",
+        "c": "0.005",
+        "d": "0.003"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "If the dry bulb temperature is 37℃ and the relative humidity is 50%, find the enthalpy of the air.",
+      "answers": {
+        "a": "88.31 kJ/kg dry air",
+        "b": "65.24 kJ/kg dry air",
+        "c": "43.56 kJ/kg dry air",
+        "d": "22.98 kJ/kg dry air"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the wet bulb temperature is 15℃ and the relative humidity is 50%, find the dew point temperature of the air.",
+      "answers": {
+        "a": "5℃",
+        "b": "10℃",
+        "c": "15℃",
+        "d": "20℃"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "advanced"
+    }
+  ]
+}

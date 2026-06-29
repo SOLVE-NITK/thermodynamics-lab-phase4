@@ -1,0 +1,69 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "When water is heated to its boiling point, it turns into saturated steam.",
+      "answers": {
+        "a": "True",
+        "b": "False"
+      },
+      "explanations": {
+        "a": "",
+        "b": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "How much moisture content does superheated steam have?",
+      "answers": {
+        "a": "0%",
+        "b": "5%",
+        "c": "100%",
+        "d": "None of the above."
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "The term v<sub>f</sub> denotes:",
+      "answers": {
+        "a": "Specific volume at superheated liquid state",
+        "b": "Specific volume at saturated liquid state",
+        "c": "Specific volume at saturated vapour state",
+        "d": "Specific volume at superheated vapour state"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is the saturation temperature for water at a pressure of 1000 kPa?",
+      "answers": {
+        "a": "255.6℃",
+        "b": "179.88℃",
+        "c": "154.5℃",
+        "d": "196℃"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "advanced"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "Lowering the temperature of superheated steam will condense it back to its original liquid state.",
+      "answers": {
+        "a": "True",
+        "b": "False"
+      },
+      "explanations": {
+        "a": "",
+        "b": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Which of the following is a poor conductor of heat?",
+      "answers": {
+        "a": "Saturated water",
+        "b": "Saturated steam",
+        "c": "Superheated steam"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "What is the change in internal energy for saturated water at 200℃?",
+      "answers": {
+        "a": "2594.2 kJ/kg",
+        "b": "850.46 kJ/kg",
+        "c": "1743.74 kJ/kg",
+        "d": "1267.5 kJ/kg"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "For superheated water at 0.3MPa and 600℃, what is the specific entropy?",
+      "answers": {
+        "a": "1.34 kJ/kgK",
+        "b": "8.59 kJ/kgK",
+        "c": "2.76 kJ/kgK",
+        "d": "5.88 kJ/kgK"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "advanced"
+    }
+  ]
+}

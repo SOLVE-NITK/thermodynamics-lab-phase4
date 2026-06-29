@@ -1,0 +1,107 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "For a substance in the two-phase region,",
+      "answers": {
+        "a": "both pressure and temperature are independent properties",
+        "b": "if pressure is given, the saturation temperature gets fixed",
+        "c": "no property other than temperature and pressure is required to be known",
+        "d": "all of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "For the measurement of quality, the state of the substance is brought from the two-phase region to",
+      "answers": {
+        "a": "single-phase region",
+        "b": "superheated region",
+        "c": "none of the above",
+        "d": "both a and b"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Given that h2 = 2618.79 kJ/kg, h<sub>f</sub> = 908.79 kJ/kg, h<sub>fg</sub> = 1890.7 kJ/kg, find the quality of steam.",
+      "answers": {
+        "a": "1.2",
+        "b": "0.443",
+        "c": "0.904",
+        "d": "0.5"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Given that h<sub>f</sub> = 874.87 kJ/kg, h<sub>g</sub> = 2794.8 kJ/kg, find the value of h<sub>fg</sub>.",
+      "answers": {
+        "a": "3669.67",
+        "b": "2000",
+        "c": "1919.93",
+        "d": "930.87"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Throttling process is a/an __________ process.",
+      "answers": {
+        "a": "Reversible and isothermal",
+        "b": "Irreversible and constant enthalpy",
+        "c": "Reversible and constant entropy",
+        "d": "Reversible and constant enthalpy"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Steam flows in a pipeline. At some point, it’s pressure is 0.1 Mpa and the temperature is found to be 120 °C. Find the specific enthalpy of steam at this point.",
+      "answers": {
+        "a": " 2716.6 kJ/kg",
+        "b": "844.89 kJ/kg",
+        "c": "1871.3 kJ/kg",
+        "d": "1947.3 kJ/kg"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "advanced"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "Psychrometry is the study of the properties of:",
+      "answers": {
+        "a": "Dry air",
+        "b": "A mixture of air and water vapour",
+        "c": "Ideal gas",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "A mixture of various gases that constitute air and water is known as:",
+      "answers": {
+        "a": "Ideal air",
+        "b": "Natural air",
+        "c": "Moist air",
+        "d": "Normal air"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "When there is a neutral equilibrium between the moist air and the liquid or solid phases of water, the air is known as:",
+      "answers": {
+        "a": "Saturated air",
+        "b": "Supersaturated air",
+        "c": "Desiccated air",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "The saturation curve in a psychrometric chart is the curve at:",
+      "answers": {
+        "a": "0% relative humidity",
+        "b": "Humidity ratio 0",
+        "c": "Humidity ratio 1",
+        "d": "100% relative humidity"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "d",
+      "difficulty": "advanced"
+    }
+  ]
+}

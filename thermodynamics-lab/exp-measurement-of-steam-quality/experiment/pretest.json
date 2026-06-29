@@ -1,0 +1,103 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "“The quality of saturated vapour is 100%”. Indicate whether this statement is",
+      "answers": {
+        "a": "True",
+        "b": "False"
+      },
+      "explanations": {
+        "a": "",
+        "b": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Given that h<sub>fg</sub> = 1716.2 kJ/kg, h<sub>f</sub> = 1085.36 kJ/kg, find the value of h<sub>g</sub>.",
+      "answers": {
+        "a": "630.84 kJ/kg",
+        "b": "2800.43 kJ/kg",
+        "c": "2801.56 kJ/kg",
+        "d": "629.21 kJ/kg"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "For a substance in the single-phase region,",
+      "answers": {
+        "a": "both pressure and temperature are independent properties",
+        "b": "if pressure is given, the temperature gets fixed",
+        "c": "none of the above",
+        "d": "both a and b"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Given that h2 = 2517.66 kJ/kg, h<sub>f</sub> = 1493.4 kJ/kg, h<sub>fg</sub> = 1191.0 kJ/kg, find the quality of steam.",
+      "answers": {
+        "a": "2",
+        "b": "0.86",
+        "c": "0.99",
+        "d": "0.43"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the throttling process",
+      "answers": {
+        "a": "h2 = h1 + h<sub>fg</sub>",
+        "b": "h1 = h2",
+        "c": "h1 = h2/h<sub>fg</sub>",
+        "d": "none of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "Steam flows in a pipeline at 1.5 MPa. After expanding to 0.1 Mpa in a throttling calorimeter, the temperature is found to be 120 °C. Find the quality of steam in the pipeline.",
+      "answers": {
+        "a": "0.96",
+        "b": "0.99",
+        "c": "0",
+        "d": "0.36"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "advanced"
+    }
+  ]
+}

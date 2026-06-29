@@ -1,0 +1,88 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "The Diesel cycle is employed for which type of engine?",
+      "answers": {
+        "a": "Spark ignition engine",
+        "b": "Compression ignition engine",
+        "c": "Both of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The typical compression ratio of the Diesel cycle is in the range:",
+      "answers": {
+        "a": "5-10",
+        "b": "10-15",
+        "c": "15-20",
+        "d": "20-25"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The Diesel cycle consists of:",
+      "answers": {
+        "a": "Two isochores and two reversible adiabatic curves",
+        "b": "Two isobars and two isothermal curves",
+        "c": "One isochore, one isobar, and two reversible adiabatic curves",
+        "d": "One isochore, one isobar, and two isothermal curves"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In the Diesel cycle, how is the fuel ignited for the combustion process?",
+      "answers": {
+        "a": "Spark plug",
+        "b": "Heat produced by compressed air",
+        "c": "Fuel injector pump",
+        "d": "Combustion valve"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "The efficiency of a Diesel cycle can be increased by:",
+      "answers": {
+        "a": "Increasing the cut-off ratio",
+        "b": "Decreasing the cut-off ratio",
+        "c": "Increasing the temperature",
+        "d": "Decreasing the temperature"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b"
+    }
+  ]
+}

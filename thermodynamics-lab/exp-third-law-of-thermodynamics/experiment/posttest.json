@@ -1,0 +1,65 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "What is the significance of the third law?",
+      "answers": {
+        "a": "It defines temperature",
+        "b": "It is useful in measuring chemical affinity",
+        "c": "It describes the behaviour of solids at low temperatures",
+        "d": "Both b and c"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In the equation S - So = kB ln(omega), what does the symbol (omega) represent?",
+      "answers": {
+        "a": "The angular velocity of the atom",
+        "b": "The number of microstates consistent with the macroscopic configuration",
+        "c": "Gibbs number"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "For a perfect crystal, what is the value of omega?",
+      "answers": {
+        "a": "0",
+        "b": "1",
+        "c": "10"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "Is it impossible to lower the temperature of any system to absolute zero in a finite number of steps?",
+      "answers": {
+        "a": "True",
+        "b": "False"
+      },
+      "explanations": {
+        "a": "",
+        "b": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    }
+  ]
+}

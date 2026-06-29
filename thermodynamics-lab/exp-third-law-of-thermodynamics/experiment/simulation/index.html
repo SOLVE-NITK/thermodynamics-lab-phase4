@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOLVE - Thermodynamics Lab - Third Law Of Thermodynamics</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css"
+    />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/query.css" />
+    <script
+      defer
+      src="https://code.jquery.com/jquery-3.7.0.min.js"
+      integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g="
+      crossorigin="anonymous"
+    ></script>
+    <script
+      defer
+      src="https://code.jquery.com/ui/1.8.17/jquery-ui.min.js"
+    ></script>
+    <script defer src="https://code.jquery.com/jquery-3.6.0.js"></script>
+    <script defer src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+    <script
+      defer
+      type="text/javascript"
+      src="//cdnjs.cloudflare.com/ajax/libs/jqueryui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js"
+    ></script>
+
+    <script defer src="js/newscript.js"></script>
+    <script type="text/javascript" src="js/MOMscript.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="title-div-container">
+        <div class="title-div">
+          <div class="logo-div">
+            <a href="#"
+              ><img src="images/logo_nitk.png" alt="Logo" class="logo"
+            /></a>
+          </div>
+          <h1>Third Law Of Thermodynamics</h1>
+        </div>
+      </div>
+      <div class="sidebar">
+        <ul class="tool-menu">
+          <li class="tool-list">
+            <img
+              id="playpausebutton"
+              onclick="simstate()"
+              src="images/bluepausedull.svg"
+              alt=""
+              class="icons"
+            />
+            <span class="playPause">Pause</span>
+          </li>
+          <li class="tool-list tool-help">
+            <img
+              id="helpbutton"
+              onclick="help()"
+              src="./images/help1.png"
+              title="Help"
+              alt="Help"
+              class="icons"
+            />
+            <span class="helpText">Help</span>
+          </li>
+
+          <li class="tool-list">
+            <img
+              id="rotationbutton"
+              onclick="location.reload();"
+              src="images/bluecwdull.svg"
+              alt=""
+              class="icons"
+              title="Refresh"
+            />
+            <span class="playPause">Refresh</span>
+          </li>
+        </ul>
+      </div>
+      <div class="main">
+        <div class="main-section">
+          <div id="simulation" class="main__task-div">
+            <h3 class="task-title">Simulation</h3>
+            <div class="canvas__div">
+              <div id="canvas-container">
+                <canvas
+                  id="simscreen"
+                  height="400"
+                  width="550"
+                  class="canvas"
+                ></canvas>
+
+                <div id="titleincanvas"></div>
+                <div class="comment-container">
+                  <div id="commentboxleft">
+                    <p id="p1" style="line-height: 0.4"></p>
+                    <!-- <p id="p2" style="line-height: 0.4"></p> -->
+                  </div>
+                  <div id="commentboxright">
+                    <p id="p6" style="line-height: 0.4"></p>
+                    <p id="p7" style="line-height: 0.4"></p>
+                  </div>
+                </div>
+                <!-- <div id="content" class="hidden" style="display: none">
+                  <p id="displayText"></p>
+                  <button id="backBtn">Back</button>
+                </div> -->
+                <div id="content">
+                  <p id="displayText"></p>
+                </div>
+              </div>
+              <div id="helpbuttons">
+                <button id="instructionsBtn" class="btns active">
+                  Instructions
+                </button>
+                <button id="statementBtn" class="btns">Statement</button>
+                <button id="formulaeBtn" class="btns">Formulae</button>
+              </div>
+
+              <div class="graph-div display-hide">
+                <canvas id="graphscreen1" class="canvas"></canvas>
+              </div>
+              <div class="graph-div display-hide">
+                <canvas id="graphscreen2" class="canvas"></canvas>
+              </div>
+              <div id="commentboxleft"></div>
+              <div id="commentboxright"></div>
+            </div>
+          </div>
+
+          <div id="variables" class="main__task-div">
+            <div class="settings-sections">
+              <h3 class="task-title" id="vartitle">Variables</h3>
+              <div class="variables-sections">
+                <div class="var-div">
+                  <label for="r2spinner">Temperature</label>
+                  <input
+                    class="var-spinner"
+                    id="r2spinner"
+                    name="value"
+                    type="number"
+                  />
+                  <div class="var-slider" id="r2slider"></div>
+                  <span class="unit">(K)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+          <div class="main__task-div footer">
+            <p class="copyright">
+              Copyright © SOLVE The Virtual Lab @ NITK Surathkal
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

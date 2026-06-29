@@ -1,0 +1,118 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "Stirling cycle is difficult to achieve in practice because it involves heat transfer through a differential temperature difference in all components including the regenerator. Indicate whether this statement is:",
+      "answers": {
+        "a": "True",
+        "b": "False"
+      },
+      "explanations": {
+        "a": "",
+        "b": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The Stirling cycle consists of:",
+      "answers": {
+        "a": "Two isothermal and two constant volume processes",
+        "b": "Two isentropic and two constant volume processes",
+        "c": "One isothermal, one isentropic and two constant volume processes",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In a Stirling cycle, heat addition and rejection does not take place at constant temperature.",
+      "answers": {
+        "a": "True",
+        "b": "False"
+      },
+      "explanations": {
+        "a": "",
+        "b": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In a Stirling cycle, expansion and compression take place at:",
+      "answers": {
+        "a": "Constant pressure",
+        "b": "Constant temperature",
+        "c": "All of the above",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Given that a Stirling cycle is operating between the temperature limits of 1393K and 351K, what is its efficiency?",
+      "answers": {
+        "a": "0.3",
+        "b": "0.752",
+        "c": "0.748",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "For ideal Stirling cycle, given: P1=4 kPa, P3=50 kPa, v1=15 m^3/kg, v3=5 m^3/kg. Calculate P2, P4, v2, v4:",
+      "answers": {
+        "a": "P2= 4 kPa, P4=50 kPa, v2=15 m^3/kg, v4=5 m^3/kg",
+        "b": "P2= 12 kPa, P4=16.67 kPa, v2=5 m^3/kg, v4=15 m^3/kg",
+        "c": "P2= 12.25 kPa, P4=10.70 kPa, v2=15 m^3/kg, v4=5 m^3/kg",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+
+      "correctAnswer": "b",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "For ideal Stirling cycle, given: P1=4 kPa, P3=50 kPa, v1=15 m^3/kg, v3=5 m^3/kg. Calculate Qin (heat added), Qout (heat rejected) and Wnet (Net work):",
+      "answers": {
+        "a": "Qin = 274.65 kJ/kg, Qout =289.34 kJ/kg, Wnet =65.92 kJ/kg",
+        "b": "Qin = 289.34 kJ/kg, Qout =208.74 kJ/kg, Wnet =65.92 kJ/kg",
+        "c": "Qin = 274.65 kJ/kg, Qout =65.92 kJ/kg, Wnet =208.74 kJ/kg",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "advanced"
+    }
+  ]
+}

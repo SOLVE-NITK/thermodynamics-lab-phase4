@@ -1,0 +1,117 @@
+{
+  "labs": [
+    
+    {
+      "id": "mechanical",
+      
+      "title": "Mechanical Engineering Lab",
+      
+      "experiments": [
+        {
+          "id": "exp_ericsson_cycle",
+        
+          "title": "Ericsson Cycle",
+        
+          "path": "./thermodynamics-lab/exp-ericsson-cycle/"
+        },
+       
+        {
+          "id": "exp_second_law_of_thermodynamics",
+
+          "title": "Second law of Thermodynamics",
+
+          "path": "./thermodynamics-lab/exp-second-law-of-thermodynamics"
+        },
+        {
+          "id": "exp_third_law_of_thermodynamics",
+
+          "title": "Third law of Thermodynamics",
+
+          "path": "./thermodynamics-lab/exp-third-law-of-thermodynamics"
+        },
+        {
+          "id": "exp_psychometric_chart",
+
+          "title": "Psychrometry chart",
+
+          "path": "./thermodynamics-lab/exp-psychometric-chart"
+        },
+        {
+          "id": "exp_compressibility_chart",
+
+          "title": "Compressibility Chart",
+
+          "path": "./thermodynamics-lab/exp-compressibility-chart"
+        },
+        {
+          "id": "exp_thermodynamics_hand_book",
+
+          "title": "Thermodynamics data handbook",
+
+          "path": "./thermodynamics-lab/exp-thermodynamics-hand-book"
+        },
+        {
+          "id": "exp_carnot_cycle",
+
+          "title": "Carnot cycle",
+
+          "path": "./thermodynamics-lab/exp-carnot-cycle"
+        },
+        {
+          "id": "exp_dual_cycle",
+
+          "title": "Dual Cycle",
+
+          "path": "./thermodynamics-lab/exp-dual-cycle"
+        },
+        {
+          "id": "exp_otto_cycle",
+
+          "title": "Otto Cycle",
+
+          "path": "./thermodynamics-lab/exp-otto-cycle"
+        },
+         {
+          "id": "exp_measurement_of_steam_quality",
+
+          "title": "Measurement of Quality of Steam",
+
+          "path": "./thermodynamics-lab/exp-measurement-of-steam-quality"
+        },
+        {
+          "id": "exp_diesel_cycle",
+
+          "title": "Diesel Cycle",
+
+          "path": "./thermodynamics-lab/exp-diesel-cycle"
+        },
+        {
+          "id": "exp_stirling_cycle",
+
+          "title": "Stirling Cycle",
+
+          "path": "./thermodynamics-lab/exp-stirling-cycle"
+        }
+      ]
+    },
+
+    {
+      "id": "fluid",
+
+      "title": "Fluid Mechanics Lab",
+
+      "experiments": [
+
+        {
+          "id": "bernoulli",
+
+          "title": "Bernoulli Experiment",
+
+          "path": "./labs/fluid/bernoulli/"
+        }
+
+      ]
+    }
+
+  ]
+}

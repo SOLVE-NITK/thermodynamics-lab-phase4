@@ -1,0 +1,90 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "At the end of the combustion phase, what is the approximate pressure in Diesel engines?",
+      "answers": {
+        "a": "20 bar",
+        "b": "25 bar",
+        "c": "30 bar",
+        "d": "35 bar"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "What is the relationship between compression ratio rk, expansion ratio re, and the cut-off ratio rc?",
+      "answers": {
+        "a": "rc = rk*re",
+        "b": "rk = rc*re",
+        "c": "re = rc*rk",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "If P1 = 4.61 kPa and the compression ratio is 4.9, what is P3 for an air standard Diesel cycle?",
+      "answers": {
+        "a": "35 kPa",
+        "b": "40 kPa",
+        "c": "50 kPa",
+        "d": "55 kPa"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the compression ratio of the Diesel cycle is 5.39 and the cut-off ratio is 3.07, what is the air standard efficiency of the cycle?",
+      "answers": {
+        "a": "0.43",
+        "b": "0.39",
+        "c": "0.25",
+        "d": "0.17"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Which of the following is true about compression ignition engines?",
+      "answers": {
+        "a": "They have higher mechanical efficiency",
+        "b": "They have higher thermodynamic efficiency",
+        "c": "They have higher volumetric efficiency",
+        "d": "All of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "d",
+      "difficulty": "advanced"
+    }
+  ]
+}

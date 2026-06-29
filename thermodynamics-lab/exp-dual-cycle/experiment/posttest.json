@@ -1,0 +1,67 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "Given that rk = 2.14, rc = 1.29, rp = 2.06, what is the air standard efficiency of the Dual cycle?",
+      "answers": {
+        "a": "0.25",
+        "b": "0.3",
+        "c": "0.45",
+        "d": "0.47"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "If the Otto, Diesel and Dual cycles have the same compression ratio, how do their efficiencies vary?",
+      "answers": {
+        "a": "ηOtto < ηDiesel < ηDual",
+        "b": "ηDiesel < ηDual < ηOtto",
+        "c": "ηDual < ηOtto < ηDiesel"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "If the Otto, Diesel and Dual cycles have the same maximum pressure, how do their efficiencies vary?",
+      "answers": {
+        "a": "ηDiesel < ηDual < ηOtto",
+        "b": "ηDual < ηOtto < ηDiesel",
+        "c": "ηOtto < ηDual < ηDiesel"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the Otto, Diesel and Dual cycles have the same maximum temperature, how do their efficiencies vary?",
+      "answers": {
+        "a": "ηDiesel < ηDual < ηOtto",
+        "b": "ηDual < ηOtto < ηDiesel",
+        "c": "ηOtto < ηDual < ηDiesel"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "advanced"
+    }
+  ]
+}

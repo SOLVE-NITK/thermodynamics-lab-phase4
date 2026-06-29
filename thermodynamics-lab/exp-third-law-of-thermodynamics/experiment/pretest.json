@@ -1,0 +1,48 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "Is the entropy of a perfect crystal at 0K zero?",
+      "answers": {
+        "a": "True",
+        "b": "False"
+      },
+      "explanations": {
+        "a": "",
+        "b": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The entropy of a system at absolute zero is determined by the number of?",
+      "answers": {
+        "a": "Crystal lattices",
+        "b": "Ground states",
+        "c": "Number of protons in the atom"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "The third law of thermodynamics is also known as?",
+      "answers": {
+        "a": "Nernst Law",
+        "b": "Boltzmann Law",
+        "c": "Maxwell Law"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "advanced"
+    }
+  ]
+}

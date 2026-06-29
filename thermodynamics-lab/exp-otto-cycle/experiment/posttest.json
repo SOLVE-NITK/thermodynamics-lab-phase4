@@ -1,0 +1,90 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "Consider the heat capacity ratio γ to be 1.4. If the compression ratio of an air standard Otto cycle is 8, what is the efficiency?",
+      "answers": {
+        "a": "56",
+        "b": "48",
+        "c": "28",
+        "d": "32"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The ratio of the actual thermal efficiency of a vehicle to its air standard efficiency is known as ________ efficiency.",
+      "answers": {
+        "a": "brake",
+        "b": "mechanical",
+        "c": "volumetric",
+        "d": "relative"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "If P1 = 5.39 kPa and the compression ratio is 3.1, what is P2 for an air standard Otto cycle?",
+      "answers": {
+        "a": "29.25 kPa",
+        "b": "35.73 kPa",
+        "c": "36.16 kPa",
+        "d": "38.54 kPa"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the compression ratio of the Otto cycle changes from 5 to 6, the percent change in the air standard efficiency is",
+      "answers": {
+        "a": "1%",
+        "b": "20%",
+        "c": "16.67%",
+        "d": "8%"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "d",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "In an SI engine, when the air-fuel mixture is ready to be ignited by the spark plug, the volume of the mixture is 4 m3/kg. What is the volume of the at the end of the combustion process?",
+      "answers": {
+        "a": "5.56 m3/kg",
+        "b": "4 m3/kg",
+        "c": "3.9 m3/kg",
+        "d": "6.62 m3/kg"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "advanced"
+    }
+  ]
+}

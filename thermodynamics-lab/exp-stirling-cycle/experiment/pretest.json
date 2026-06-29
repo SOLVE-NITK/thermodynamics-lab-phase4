@@ -1,0 +1,97 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "Does the Stirling cycle utilize regeneration?",
+      "answers": {
+        "a": "Yes",
+        "b": "No"
+      },
+      "explanations": {
+        "a": "",
+        "b": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "When operating between the same temperature limits, the thermal efficiency of Stirling cycle is",
+      "answers": {
+        "a": "Greater than that of Carnot cycle",
+        "b": "Equal to that of Carnot cycle",
+        "c": "Lesser than that of Carnot cycle"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The ideal Stirling cycle is",
+      "answers": {
+        "a": "Totally reversible",
+        "b": "Internally reversible",
+        "c": "Both of the above",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Consider the ideal Otto, Stirling and Carnot cycles operating between the same temperature limits. Which of the following is correct?",
+      "answers": {
+        "a": "Efficiency of Otto cycle < Efficiency of Carnot cycle = Efficiency of Stirling cycle",
+        "b": "Efficiency of Otto cycle > Efficiency of Carnot cycle = Efficiency of Stirling cycle",
+        "c": "Efficiency of Otto cycle = Efficiency of Carnot cycle = Efficiency of Stirling cycle",
+        "d": "Efficiency of Otto cycle = Efficiency of Carnot cycle > Efficiency of Stirling cycle"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Given that a Stirling cycle is operating between the temperature limits of 1900K and 350K, what is its efficiency?",
+      "answers": {
+        "a": "0.98",
+        "b": "5.66",
+        "c": "0.56",
+        "d": "0.82"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "d",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "Is the Stirling engine an external combustion engine?",
+      "answers": {
+        "a": "Yes",
+        "b": "No"
+      },
+      "explanations": {
+        "a": "",
+        "b": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    }
+  ]
+}

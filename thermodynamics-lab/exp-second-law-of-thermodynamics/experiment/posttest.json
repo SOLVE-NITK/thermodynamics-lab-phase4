@@ -1,0 +1,73 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "An ideal gas undergoes a process from State 1 (300K, 100kPa) to State 2 (600K, 500kPa). The specific heats of the ideal gas are Cp = 1 kJ/kgK and Cv = 0.7 kJ/kgK. The change in entropy of the ideal gas from State 1 to State 2 is:",
+      "answers": {
+        "a": "0.13",
+        "b": "0.21",
+        "c": "0.27",
+        "d": "0.34"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "1 kg of an ideal gas undergoes an irreversible process from State 1 (1 bar, 300 K) to State 2 (2 bar, 300 K). The change in specific entropy (s<sub>2</sub> - s<sub>1</sub>) of the gas in the process is:",
+      "answers": {
+        "a": "-199",
+        "b": "-210",
+        "c": "-187",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Consider the fluid in subsystem 1 to be butane of mass 1 kg and the fluid in subsystem 2 to be water with mass 1 kg. Let T1 be 200℃ and T2 be 205℃. When the partition is removed, what is the temperature of the mixed fluid at equilibrium?",
+      "answers": {
+        "a": "202.5℃",
+        "b": "201.6℃",
+        "c": "203.95℃",
+        "d": "203.2℃"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Consider the fluids in both the subsystems to be water with mass 1 kg each. Let T1 be 200℃ and T2 be 205℃. When the partition is removed, what is the change in entropy of the universe?",
+      "answers": {
+        "a": "0.012 kJ/kgK",
+        "b": "0.12 kJ/kgK",
+        "c": "0.00012 kJ/kgK",
+        "d": "0.000012 kJ/kgK"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "advanced"
+    }
+  ]
+}

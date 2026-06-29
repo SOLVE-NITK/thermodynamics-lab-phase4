@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      SOLVE - Thermodynamics Lab - Second law(Principle Of Increase Of Entropy)
+    </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css"
+    />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/query.css" />
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/graph.ob.js"></script>
+    <script src="js/graph_multiline_use.ob.js"></script>
+    <script src="js/newscript.js"></script>
+  </head>
+  <body onload="varinit();start();simstate()">
+    <div id="container" class="container">
+      <div class="title-div-container">
+        <div class="title-div">
+          <div class="logo-div">
+            <a href="#"
+              ><img src="images/logo_nitk.png" alt="Logo" class="logo"
+            /></a>
+          </div>
+          <h1>Principle Of Increase Of Entropy</h1>
+        </div>
+      </div>
+      <div class="sidebar">
+        <ul class="tool-menu">
+          <!-- <li class="tool-list">
+            <a
+              href="#simulation"
+              class="tool-link"
+              title="Simulation"
+              onclick="simstate();"
+              ontouchstart="window.location.href ='#simulation';"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="#089B93"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="#ffffff"
+                class="icons"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3 8.25V18a2.25 2.25 0 002.25 2.25h13.5A2.25 2.25 0 0021 18V8.25m-18 0V6a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 6v2.25m-18 0h18M5.25 6h.008v.008H5.25V6zM7.5 6h.008v.008H7.5V6zm2.25 0h.008v.008H9.75V6z"
+                />
+              </svg>
+            </a>
+            <span>Simulation</span>
+          </li> -->
+
+          <li class="tool-list">
+            <a
+              href="#simulation"
+              class="tool-link"
+              title="Simulation"
+              onclick="simstateFirst();"
+              ontouchstart="window.location.href ='#simulation';"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="#089B93"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="#ffffff"
+                class="icons"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3 8.25V18a2.25 2.25 0 002.25 2.25h13.5A2.25 2.25 0 0021 18V8.25m-18 0V6a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 6v2.25m-18 0h18M5.25 6h.008v.008H5.25V6zM7.5 6h.008v.008H7.5V6zm2.25 0h.008v.008H9.75V6z"
+                />
+              </svg>
+            </a>
+            <span>Simulation</span>
+          </li>
+
+          <li class="tool-list" id="variablesIcon">
+            <a
+              href="#variables"
+              class="tool-link"
+              title="Variables"
+              ontouchstart="window.location.href ='#variables';"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="#ffffff"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="#089B93"
+                class="icons"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M4.745 3A23.933 23.933 0 003 12c0 3.183.62 6.22 1.745 9M19.5 3c.967 2.78 1.5 5.817 1.5 9s-.533 6.22-1.5 9M8.25 8.885l1.444-.89a.75.75 0 011.105.402l2.402 7.206a.75.75 0 001.104.401l1.445-.889m-8.25.75l.213.09a1.687 1.687 0 002.062-.617l4.45-6.676a1.688 1.688 0 012.062-.618l.213.09"
+                />
+              </svg>
+            </a>
+            <span>Variables</span>
+          </li>
+
+          <li class="tool-list">
+            <img
+              id="playpausebutton"
+              title="Play/Pause"
+              onclick="simstate()"
+              src="images/bluepausedull.svg"
+              alt=""
+              class="icons"
+            />
+            <span class="playPause">Pause</span>
+          </li>
+
+          <li class="tool-list tool-help">
+            <img
+              id="helpbutton"
+              onclick="help()"
+              src="./images/help1.png"
+              title="Help"
+              alt="Help"
+              class="icons"
+            />
+            <span class="helpText">Help</span>
+          </li>
+
+          <li class="tool-list">
+            <img
+              id="rotationbutton"
+              onclick="location.reload();"
+              src="images/bluecwdull.svg"
+              alt=""
+              class="icons"
+              title="Refresh"
+            />
+            <span class="playPause">Refresh</span>
+          </li>
+        </ul>
+      </div>
+      <div class="main">
+        <div class="main-section">
+          <div id="simulation" class="main__task-div">
+            <h3 class="task-title">Simulation</h3>
+            <div class="canvas__div">
+              <div id="simscreen1"></div>
+              <div id="canvas-container">
+                <canvas id="simscreen"></canvas>
+                <button
+                  id="rpbutton"
+                  onclick="move2()"
+                  disabled
+                  style="opacity: 0.5"
+                >
+                  Remove Partition
+                </button>
+
+                <button id="Addbutton" onclick="move3()">Add Partition</button>
+
+                <div id="titleincanvas"></div>
+
+                <div id="comment-container">
+                  <div id="commentboxleft">
+                    <p id="p1">Text 1</p>
+                    <p id="p2">Text 2</p>
+                    <p id="p3">Text 3</p>
+                  </div>
+
+                  <div id="commentboxright">
+                    <p id="p4">Text 4</p>
+                    <p id="p5">Text 5</p>
+                    <p id="p6">Text 6</p>
+                  </div>
+                </div>
+
+                <div id="subsystem1">
+                  <p id="ps1" class="ps-style">SUBSYSTEM 1</p>
+                </div>
+                <div id="subsystem2">
+                  <p id="ps2" class="ps-style">SUBSYSTEM 2</p>
+                </div>
+
+                <div id="content">
+                  <p id="displayText"></p>
+                </div>
+              </div>
+              <div id="helpbuttons">
+                <button id="instructionsBtn0" class="btns active">Aim</button>
+                <button id="instructionsBtn" class="btns active">
+                  Abbreviations
+                </button>
+
+                <button id="formulaeBtn" class="btns">Formulae</button>
+              </div>
+
+              <div id="commentboxleft"></div>
+              <div id="commentboxright"></div>
+            </div>
+          </div>
+
+          <div id="vartitle" class="main__task-div">
+            <div class="settings-sections">
+              <h3 class="task-title" id="vartitle">Variables</h3>
+              <div class="variables-sections">
+                <div class="fluid-grid">
+                  <div class="fluid-container">
+                    <div class="controls">
+                      <span class="fluidText"><b>Fluid 1</b></span>
+                      <div class="radio-group">
+                        <span>Water</span>
+                        <input
+                          type="radio"
+                          id="radio1"
+                          name="chart1"
+                          onclick="check1();"
+                        />
+                      </div>
+                      <div class="radio-group">
+                        <span>Air</span>
+                        <input
+                          type="radio"
+                          id="radio2"
+                          name="chart1"
+                          onclick="check2();"
+                        />
+                      </div>
+                      <div class="radio-group">
+                        <span>Butane</span>
+                        <input
+                          type="radio"
+                          id="radio3"
+                          name="chart1"
+                          onclick="check3();"
+                        />
+                      </div>
+                    </div>
+
+                    <div class="controls">
+                      <span class="fluidText"><b>Fluid 2</b></span>
+                      <div class="radio-group">
+                        <span>Water</span>
+                        <input
+                          type="radio"
+                          id="radio4"
+                          name="chart2"
+                          onclick="check4();"
+                        />
+                      </div>
+                      <div class="radio-group">
+                        <span>Air</span>
+                        <input
+                          type="radio"
+                          id="radio5"
+                          name="chart2"
+                          onclick="check5();"
+                        />
+                      </div>
+                      <div class="radio-group">
+                        <span>Butane</span>
+                        <input
+                          type="radio"
+                          id="radio6"
+                          name="chart2"
+                          onclick="check6();"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="var-div">
+                  <label for="l1spinner">Temperature T<sub>1</sub></label>
+
+                  <div class="input-wrapper">
+                    <input id="l1spinner" />
+                    <div id="l1slider"></div>
+                  </div>
+
+                  <span class="unit">(°C)</span>
+                </div>
+
+                <div class="var-div">
+                  <label for="l2spinner">Temperature T<sub>2</sub></label>
+
+                  <div class="input-wrapper">
+                    <input id="l2spinner" />
+                    <div id="l2slider"></div>
+                  </div>
+
+                  <span class="unit">(°C)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="main__task-div footer">
+            <p class="copyright">
+              Copyright © SOLVE The Virtual Lab @ NITK Surathkal
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

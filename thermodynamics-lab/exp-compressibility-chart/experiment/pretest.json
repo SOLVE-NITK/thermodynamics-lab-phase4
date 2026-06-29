@@ -1,0 +1,103 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "Given that the refrigerant R-134a is at 1MPa and its critical pressure value is 4.059 MPa, what is the value of reduced pressure?",
+      "answers": {
+        "a": "0.246",
+        "b": "4.059",
+        "c": "1",
+        "d": "0.863"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Which of these is correct about the compressibility of ideal gases?",
+      "answers": {
+        "a": "Z>1",
+        "b": "Z<1",
+        "c": "Z=>1",
+        "d": "Z=1"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "For a certain gas, given that Z=0.84 and v<sub>ideal</sub> i.e., the volume obtained from the ideal gas equation is 0.026325 m<sup>3</sup>/kg, calculate the actual specific volume.",
+      "answers": {
+        "a": "31.9 m<sup>3</sup>/kg",
+        "b": "0.031339 m<sup>3</sup>/kg",
+        "c": "c. 0.022113 m<sup>3</sup>/kg",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Given that the actual specific volume of superheated water is 0.0269 m<sup>3</sup>/kg, calculate the pseudo-reduced specific volume. (R=0.4615 kJ/kg.K, P<sub>cr</sub>=22.06 MPa, T<sub>cr</sub>=647.1 K)",
+      "answers": {
+        "a": "1.964",
+        "b": "1.987",
+        "c": "1.920",
+        "d": "0.564"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "Z is defined as",
+      "answers": {
+        "a": "Z=Pv/RT",
+        "b": "Z=v<sub>actual</sub>/v<sub>ideal</sub>",
+        "c": "Both of the above",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "“The Z factor is approximately the same for all gases at the same reduced temperature and reduced pressure.” Indicate whether this statement is true or false",
+      "answers": {
+        "a": "True",
+        "b": "False"
+      },
+      "explanations": {
+        "a": "",
+        "b": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    }
+  ]
+}

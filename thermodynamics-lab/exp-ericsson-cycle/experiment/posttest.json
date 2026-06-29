@@ -1,0 +1,116 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "“Ericsson cycle is difficult to achieve in practice because it involves heat transfer through a differential temperature difference in all components including the regenerator”. Indicate whether this statement is",
+      "answers": {
+        "a": "True",
+        "b": "False"
+      },
+      "explanations": {
+        "a": "",
+        "b": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The Ericsson cycle consists of",
+      "answers": {
+        "a": "Two isothermal and two constant pressure processes",
+        "b": "Two isentropic and two constant pressure processes",
+        "c": "One isothermal, one isentropic and two constant pressure processes",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In an Ericsson cycle, heat addition and rejection does not take place at constant temperature.",
+      "answers": {
+        "a": "True",
+        "b": "False"
+      },
+      "explanations": {
+        "a": "",
+        "b": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In an Ericsson cycle, expansion and compression take place at",
+      "answers": {
+        "a": "Constant pressure",
+        "b": "Constant temperature",
+        "c": "All of the above",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Given that an Ericsson cycle is operating between the temperature limits of 1200K and 300K, what is its efficiency?",
+      "answers": {
+        "a": "0.57",
+        "b": "0.75",
+        "c": "3",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "For ideal Ericsson cycle, given: P1=3 kPa, P3=8 kPa, v1=9 m<sup>3</sup>/kg, v3=7 m<sup>3</sup>/kg. Calculate P2, P4, v2, v4",
+      "answers": {
+        "a": "P2= 8 kPa, P4=3 kPa, v2=3.38 m<sup>3</sup>/kg, v4=18.67 m<sup>3</sup>/kg",
+        "b": "P2= 3 kPa, P4=8 kPa, v2=7 m<sup>3</sup>/kg, v4=9 m<sup>3</sup>/kg",
+        "c": "P2= 12.25 kPa, P4=10.70 kPa, v2=9.45 m<sup>3</sup>/kg, v4=6.78 m<sup>3</sup>/kg",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "For ideal Ericsson cycle, given: P1=3 kPa, P3=8 kPa, v1=9 m<sup>3</sup>/kg, v3=7 m<sup>3</sup>/kg. Calculate Qin (heat added), Qout (heat rejected) and Wnet (Net work).",
+      "answers": {
+        "a": "Qin = 26.48 kJ/kg, Qout =54.93 kJ/kg, Wnet =26.48 kJ/kg",
+        "b": "Qin = 28.44 kJ/kg, Qout =54.93 kJ/kg, Wnet =26.48 kJ/kg",
+        "c": "Qin = 54.93 kJ/kg, Qout =26.48 kJ/kg, Wnet =28.44 kJ/kg",
+        "d": "None of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "advanced"
+    }
+  ]
+}

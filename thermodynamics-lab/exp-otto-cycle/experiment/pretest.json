@@ -1,0 +1,88 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "The Otto cycle is employed for which type of engine?",
+      "answers": {
+        "a": "Spark ignition engine",
+        "b": "Compression ignition engine",
+        "c": "Both of the above"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "The correct sequence of processes for the Otto cycle is:",
+      "answers": {
+        "a": "Expansion - Combustion - Heat removal - Compression",
+        "b": "Compression - Heat removal - Expansion - Combustion",
+        "c": "Compression - Combustion - Expansion - Heat removal",
+        "d": "Combustion - Expansion - Heat removal - Compression"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "The Otto cycle consists of:",
+      "answers": {
+        "a": "Two isochores and two isothermal curves",
+        "b": "Two isobars and two isothermal curves",
+        "c": "Two isochores and two reversible adiabatic curves",
+        "d": "Two isobars and two reversible adiabatic curves"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "The pressure is maximum at the end of which process:",
+      "answers": {
+        "a": "Isentropic compression",
+        "b": "Constant volume combustion",
+        "c": "Isentropic expansion",
+        "d": "Constant volume heat removal"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "b",
+      "difficulty": "advanced"
+    },
+    {
+      "question": "The efficiency of an Otto cycle can be increased by:",
+      "answers": {
+        "a": "Increasing the compression ratio",
+        "b": "Decreasing the compression ratio",
+        "c": "Increasing the temperature",
+        "d": "Decreasing the temperature"
+      },
+      "explanations": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": ""
+      },
+      "correctAnswer": "a",
+      "difficulty": "advanced"
+    }
+  ]
+}

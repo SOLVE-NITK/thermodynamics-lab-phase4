@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOLVE - Thermodynamics Lab - Thermodynamics Data Handbook</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css"
+    />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/query.css" />
+    <script
+      defer
+      src="https://code.jquery.com/jquery-3.7.0.min.js"
+      integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g="
+      crossorigin="anonymous"
+    ></script>
+    <script
+      defer
+      src="https://code.jquery.com/ui/1.8.17/jquery-ui.min.js"
+    ></script>
+    <script defer src="https://code.jquery.com/jquery-3.6.0.js"></script>
+    <script defer src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+    <script
+      defer
+      type="text/javascript"
+      src="//cdnjs.cloudflare.com/ajax/libs/jqueryui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js"
+    ></script>
+
+    <script defer src="js/newscript.js"></script>
+    <script type="text/javascript" src="js/MOMscript.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="title-div-container">
+        <div class="title-div">
+          <div class="logo-div">
+            <a href="#"
+              ><img src="images/logo_nitk.png" alt="Logo" class="logo"
+            /></a>
+          </div>
+          <h1>Thermodynamics Data Handbook</h1>
+        </div>
+      </div>
+      <div class="sidebar">
+        <ul class="tool-menu">
+          <li class="tool-list">
+            <a
+              href="#simulation"
+              class="tool-link"
+              title="Simulation"
+              onclick="simstate();"
+              ontouchstart="window.location.href ='#simulation';"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="#089B93"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="#ffffff"
+                class="icons"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3 8.25V18a2.25 2.25 0 002.25 2.25h13.5A2.25 2.25 0 0021 18V8.25m-18 0V6a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 6v2.25m-18 0h18M5.25 6h.008v.008H5.25V6zM7.5 6h.008v.008H7.5V6zm2.25 0h.008v.008H9.75V6z"
+                />
+              </svg>
+            </a>
+            <span>Simulation</span>
+          </li>
+
+          <li class="tool-list tool-help">
+            <img
+              id="helpbutton"
+              onclick="help()"
+              src="./images/help1.png"
+              title="Help"
+              alt="Help"
+              class="icons"
+            />
+            <span class="helpText">Help</span>
+          </li>
+
+          <li class="tool-list">
+            <img
+              id="rotationbutton"
+              onclick="location.reload();"
+              src="images/bluecwdull.svg"
+              alt=""
+              class="icons"
+              title="Refresh"
+            />
+            <span class="playPause">Refresh</span>
+          </li>
+        </ul>
+      </div>
+      <div class="main">
+        <div class="main-section">
+          <div id="simulation" class="main__task-div">
+            <h3 class="task-title">Simulation</h3>
+            <div class="canvas__div">
+              <div id="canvas-container">
+                <div id="scroll_div">
+                  <canvas
+                    id="simscreen"
+                    height="1800px"
+                    width="1250px"
+                    style="z-index: 10"
+                  >
+                    <img
+                      id="image1"
+                      width="900px"
+                      height="900px"
+                      src="images/superheat.png"
+                      style="z-index: -1"
+                    />
+                    <img
+                      id="image2"
+                      width="1000px"
+                      height="900px"
+                      src="images/graph.png"
+                      style="z-index: -2"
+                    />
+                    <img
+                      id="image3"
+                      width="1000px"
+                      height="900px"
+                      src="images/temp.png"
+                      style="z-index: -3"
+                    />
+                  </canvas>
+                </div>
+
+                <div style="width: 200px"></div>
+
+                <div id="titleincanvas"></div>
+
+                <div class="comment-container">
+                  <div class="grid-1 grid-2 grid-3">
+                    <table>
+                      <thead>
+                        <tr>
+                          <th>Pressure P (kPa)</th>
+                          <th>Temperature T<sub>sat</sub> (<sup>o</sup>C)</th>
+
+                          <th>v<sub>f</sub> (m<sup>3</sup>/kg)</th>
+                          <th>v<sub>g</sub> (m<sup>3</sup>/kg)</th>
+                          <th>u<sub>f</sub> (kJ/kg)</th>
+                          <th>u<sub>g</sub> (kJ/kg)</th>
+                          <th>h<sub>f</sub> (kJ/kg)</th>
+                          <th>h<sub>g</sub> (kJ/kg)</th>
+                          <th>s<sub>f</sub> (kJ/kg.K)</th>
+                          <th>s<sub>g</sub> (kJ/kg.K)</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td id="p1"></td>
+                          <td id="p2"></td>
+
+                          <td id="p3"></td>
+                          <td id="p4"></td>
+                          <td id="p5"></td>
+                          <td id="p11"></td>
+                          <td id="p22"></td>
+                          <td id="p33"></td>
+                          <td id="p44"></td>
+                          <td id="p55"></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <div class="grid-4 grid-5">
+                    <table>
+                      <thead>
+                        <tr>
+                          <th>Pressure P (MPa)</th>
+                          <th>Temperature T (°C)</th>
+                          <th>Specific volume (v) (m<sup>3</sup>/kg)</th>
+                          <th>Specific Internal Energy (u) (kJ/kg)</th>
+                          <th>Specific Enthalpy(h) (kJ/kg)</th>
+                          <th>Specific Entropy(s) (kJ/kg.K)</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td id="p71"></td>
+                          <td id="p72"></td>
+                          <td id="p73"></td>
+                          <td id="p74"></td>
+                          <td id="p75"></td>
+                          <td id="p76"></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+
+                <div id="content">
+                  <p id="displayText"></p>
+                </div>
+              </div>
+              <div id="helpbuttons">
+                <button id="instructionsBtn" class="btns active">
+                  Instructions
+                </button>
+                <button id="statementBtn" class="btns">Abbreviations</button>
+                <button id="formulaeBtn" class="btns">Formulae</button>
+              </div>
+
+              <div class="graph-div display-hide">
+                <canvas id="graphscreen1" class="canvas"></canvas>
+              </div>
+              <div class="graph-div display-hide">
+                <canvas id="graphscreen2" class="canvas"></canvas>
+              </div>
+              <div id="commentboxleft"></div>
+              <div id="commentboxright"></div>
+            </div>
+          </div>
+
+          <div id="variables" class="main__task-div">
+            <div class="settings-sections">
+              <h3 class="task-title" id="vartitle">Variables</h3>
+              <div class="variables-sections">
+                <!-- Saturated Water Section -->
+                <div class="var-div">
+                  <div class="varname">
+                    <input
+                      name="featured_ad"
+                      value="1"
+                      type="radio"
+                      id="yes4"
+                      onclick="resetradio(this);"
+                    />
+                    <b>SATURATED WATER</b>
+                    <br />
+                    <div class="buttons" id="yes3">
+                      <!-- Pressure -->
+                      <div id="yes5">
+                        <input
+                          type="radio"
+                          name="ad_pack_id"
+                          value="blue"
+                          id="yes"
+                          onclick="setcheckbox();"
+                        />
+                        <b>Pressure (kPa)</b>
+                      </div>
+                      <select
+                        id="psat"
+                        class="blue box"
+                        name="type"
+                        onchange="check1(this.value);"
+                      >
+                        <option value="select" disabled selected id="select1">
+                          Select
+                        </option>
+                        <option value="1">15 kPa</option>
+                        <option value="2">375 kPa</option>
+                        <option value="3">700 kPa</option>
+                        <option value="4">1000 kPa</option>
+                        <option value="5">13000 kPa</option>
+                        <option value="6">22064 kPa</option>
+                      </select>
+                      <br />
+
+                      <!-- Temperature -->
+                      <div class="varname">
+                        <div id="yes6">
+                          <input
+                            type="radio"
+                            name="ad_pack_id"
+                            value="white"
+                            id="yes2"
+                            onclick="setcheckboxs();"
+                          />
+                          <b>Temperature (<sup>o</sup>C)</b>
+                        </div>
+                        <select
+                          id="vsat"
+                          class="white box"
+                          name="type"
+                          onchange="check2(this.value);"
+                        >
+                          <option value="select" disabled selected id="select2">
+                            Select
+                          </option>
+                          <option value="1">0.01</option>
+                          <option value="2">50</option>
+                          <option value="3">120</option>
+                          <option value="4">200</option>
+                          <option value="5">275</option>
+                          <option value="6">373.95</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Superheated Water Section -->
+                <div class="var-div">
+                  <div class="varname">
+                    <input
+                      name="featured_ad"
+                      value="1"
+                      type="radio"
+                      onclick="resetradio1(this);disabled"
+                    />
+                    <b>SUPERHEATED WATER</b>
+                    <br />
+                    <div class="buttons1" id="ok">
+                      <!-- Pressure -->
+                      <div id="ok1" onclick="setcheckbox1();">
+                        <b>Pressure (MPa)</b>
+                      </div>
+                      <div class="pressure">
+                        <select
+                          name=""
+                          id="pressure"
+                          onchange="displayTemperature(this.value)"
+                        >
+                          <option value="">Select</option>
+                        </select>
+                      </div>
+
+                      <!-- Temperature -->
+                      <div id="ok2" onclick="setcheckbox1();">
+                        <b>Temperature (<sup>o</sup>C)</b>
+                      </div>
+                      <div class="temperature">
+                        <select
+                          name=""
+                          id="temperature"
+                          onchange="drawBox(this.value)"
+                        >
+                          <option value="">Select</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="main__task-div footer">
+            <p class="copyright">
+              Copyright © SOLVE The Virtual Lab @ NITK Surathkal
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
